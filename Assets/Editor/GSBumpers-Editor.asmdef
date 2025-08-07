@@ -1,0 +1,10 @@
+{
+  "name": "GSBumpers-Editor",
+  "references": [
+    "GSBumpers"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
